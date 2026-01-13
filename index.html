@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GamingSphere | Esports & Gaming IPs</title>
+
+<!-- Premium Font -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #020202;
+  --panel: #0b0b0b;
+  --text: #ffffff;
+  --muted: #a1a1a1;
+  --glow: #8a2be2;
+  --glow-soft: rgba(138,43,226,0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* NAV */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(2,2,2,0.85);
+  backdrop-filter: blur(12px);
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--glow-soft);
+}
+
+.brand img {
+  height: 44px;
+}
+
+nav a {
+  margin-left: 26px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+nav a:hover {
+  color: var(--glow);
+  opacity: 1;
+}
+
+/* GLOW CONTAINER */
+.glow-section {
+  position: relative;
+  max-width: 1200px;
+  margin: 90px auto;
+  padding: 80px 60px;
+  background: var(--panel);
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.glow-section::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    var(--glow),
+    transparent 70%
+  );
+  filter: blur(22px);
+  opacity: 0.8;
+  animation: rotateGlow 8s linear infinite;
+}
+
+.glow-section::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  background: var(--panel);
+  border-radius: 20px;
+  z-index: 1;
+}
+
+@keyframes rotateGlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+}
+
+.hero-logo {
+  height: 100px;
+  margin-bottom: 30px;
+  filter: drop-shadow(0 0 25px var(--glow-soft));
+}
+
+h1 {
+  font-size: 3.4rem;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--muted);
+  max-width: 900px;
+  margin: 0 auto 45px;
+}
+
+/* BUTTON */
+.cta {
+  padding: 16px 44px;
+  border-radius: 999px;
+  border: 1px solid var(--glow);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 0 35px var(--glow-soft);
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background: var(--glow);
+  box-shadow: 0 0 60px rgba(138,43,226,0.8);
+}
+
+/* SECTIONS */
+h2 {
+  font-size: 2.6rem;
+  margin-bottom: 24px;
+}
+
+p {
+  color: var(--muted);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #070707;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--glow-soft);
+}
+
+.card strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+/* EVENTS */
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.event {
+  background: #070707;
+  border-radius: 18px;
+  border: 1px solid var(--glow-soft);
+  overflow: hidden;
+}
+
+.event img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.event .info {
+  padding: 22px;
+}
+
+.event h4 {
+  color: var(--glow);
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 60px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  header {
+    padding: 16px 30px;
+  }
+  h1 {
+    font-size: 2.4rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <img src="assets/logo/gamingsphere-logo.png" alt="GamingSphere">
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#events">IPs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="glow-section hero">
+  <div class="inner">
+    <img src="assets/logo/gamingsphere-logo.png" alt="GamingSphere" class="hero-logo">
+    <h1>The Future of Esports Infrastructure</h1>
+    <p>
+      GamingSphere builds and operates white-label gaming IPs, esports leagues,
+      and scalable competitive ecosystems for brands and publishers.
+    </p>
+    <a href="#contact" class="cta">Build With GamingSphere</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="glow-section">
+  <div class="inner">
+    <h2>About GamingSphere</h2>
+    <p>
+      We are the engine behind modern esports. From league operations and IP design
+      to branding, marketing, and long-term scale — GamingSphere delivers infrastructure,
+      not just events.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="glow-section">
+  <div class="inner">
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card"><strong>Esports League Operations</strong>End-to-end execution & governance.</div>
+      <div class="card"><strong>Gaming IP Creation</strong>White-label formats built to scale.</div>
+      <div class="card"><strong>Branding Systems</strong>Identity & asset ecosystems.</div>
+      <div class="card"><strong>Marketing & Growth</strong>Campaigns engineered for gamers.</div>
+      <div class="card"><strong>Theme Curation</strong>World-building & visual direction.</div>
+      <div class="card"><strong>Sponsorship Enablement</strong>Native brand integrations.</div>
+    </div>
+  </div>
+</section>
+
+<!-- IPs / EVENTS -->
+<section id="events" class="glow-section">
+  <div class="inner">
+    <h2>GamingSphere IPs</h2>
+    <div class="events">
+      <div class="event">
+        <img src="https://via.placeholder.com/400x200?text=League+IP" alt="">
+        <div class="info">
+          <h4>Premier League Series</h4>
+          <p>Multi-region competitive league infrastructure.</p>
+        </div>
+      </div>
+      <div class="event">
+        <img src="https://via.placeholder.com/400x200?text=Tournament+IP" alt="">
+        <div class="info">
+          <h4>Open Championship</h4>
+          <p>Scalable grassroots-to-pro tournament system.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="glow-section">
+  <div class="inner">
+    <h2>Let’s Build the Next Gaming IP</h2>
+    <p>
+      Partner with GamingSphere to create future-ready esports ecosystems.
+    </p>
+    <br>
+    <a href="mailto:contact@gamingsphere.com" class="cta">Contact GamingSphere</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 GamingSphere. All rights reserved.
+</footer>
+
+</body>
+</html>
